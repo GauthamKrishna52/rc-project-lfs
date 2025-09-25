@@ -1,0 +1,12 @@
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 20ms]
+  create-invalidation-state 37ms
+  execute-generate-process
+    [gap of 30ms]
+    exec-configure 3648ms
+    [gap of 31ms]
+  execute-generate-process completed in 3709ms
+  [gap of 41ms]
+generate_cxx_metadata completed in 3965ms
+
